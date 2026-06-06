@@ -1,2 +1,2 @@
-# OLIMATH_SMP
+# -OLYMATH-
 Sistem Seleksi Olimpiade Matematika SMP
